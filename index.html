@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美錦エネルギー株式会社 | Meijin Energy Co., Ltd.</title>
+    <meta name="description" content="次世代エネルギーの普及と豊かな住環境の創造 - Energy for Future, Space for Living">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Source+Sans+3:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M20 12L28 16V24L20 28L12 24V16L20 12Z" fill="currentColor"/>
+                        <circle cx="20" cy="20" r="3" fill="var(--color-bg)"/>
+                    </svg>
+                </span>
+                <span class="logo-text">
+                    <span class="logo-main" data-lang-ja="美錦エネルギー" data-lang-en="MEIJIN ENERGY" data-lang-zh="美锦能源">美錦エネルギー</span>
+                    <span class="logo-sub">BIKIN.Co.,Ltd.</span>
+                </span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-lang-ja="ホーム" data-lang-en="Home" data-lang-zh="首页">ホーム</a></li>
+                    <li><a href="#company" class="nav-link" data-lang-ja="会社概要" data-lang-en="Company" data-lang-zh="公司概况">会社概要</a></li>
+                    <li><a href="#business" class="nav-link" data-lang-ja="事業内容" data-lang-en="Business" data-lang-zh="业务介绍">事業内容</a></li>
+                    <li><a href="#sustainability" class="nav-link" data-lang-ja="サステナビリティ" data-lang-en="Sustainability" data-lang-zh="可持续发展">サステナビリティ</a></li>
+                    <li><a href="#news" class="nav-link" data-lang-ja="ニュース" data-lang-en="News" data-lang-zh="新闻资讯">ニュース</a></li>
+                    <li><a href="#contact" class="nav-link" data-lang-ja="お問い合わせ" data-lang-en="Contact" data-lang-zh="联系我们">お問い合わせ</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="ja">日本語</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="zh">中文</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" data-slide="energy">
+                <div class="hero-bg">
+                    <div class="hero-gradient energy-gradient"></div>
+                    <div class="hero-particles" id="particles1"></div>
+                </div>
+                <div class="hero-content">
+                    <span class="hero-label" data-lang-ja="水素エネルギー事業" data-lang-en="Hydrogen Energy Division" data-lang-zh="氢能业务">水素エネルギー事業</span>
+                    <h1 class="hero-title">
+                        <span data-lang-ja="日中水素エネルギー技術の" data-lang-en="Bridging Japan-China" data-lang-zh="作为中日氢能">日中水素エネルギー技術の</span>
+                        <span class="hero-title-accent" data-lang-ja="架け橋" data-lang-en="Hydrogen Technology" data-lang-zh="技术的桥梁">架け橋</span>
+                    </h1>
+                    <p class="hero-desc" data-lang-ja="クリーンな未来を共に創造する" data-lang-en="Creating a clean future together" data-lang-zh="共同创造清洁的未来">クリーンな未来を共に創造する</p>
+                    <a href="#hydrogen" class="hero-btn" data-lang-ja="詳しく見る" data-lang-en="Learn More" data-lang-zh="了解更多">詳しく見る</a>
+                </div>
+            </div>
+            <div class="hero-slide" data-slide="realestate">
+                <div class="hero-bg">
+                    <div class="hero-gradient realestate-gradient"></div>
+                    <div class="hero-pattern"></div>
+                </div>
+                <div class="hero-content">
+                    <span class="hero-label" data-lang-ja="不動産事業" data-lang-en="Real Estate Division" data-lang-zh="不动产业务">不動産事業</span>
+                    <h1 class="hero-title">
+                        <span data-lang-ja="此処に住まう" data-lang-en="Creating Value in" data-lang-zh="打造在此">此処に住まう</span>
+                        <span class="hero-title-accent" data-lang-ja="価値を創造する" data-lang-en="Living Spaces" data-lang-zh="生活的价值">価値を創造する</span>
+                    </h1>
+                    <p class="hero-desc" data-lang-ja="大阪の中心で、新しい暮らしを提案" data-lang-en="Proposing new lifestyles in the heart of Osaka" data-lang-zh="在大阪中心，提案新的生活方式">大阪の中心で、新しい暮らしを提案</p>
+                    <a href="#realestate" class="hero-btn" data-lang-ja="詳しく見る" data-lang-en="Learn More" data-lang-zh="了解更多">詳しく見る</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-nav">
+            <button class="hero-nav-btn active" data-target="energy">
+                <span class="hero-nav-icon energy-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </span>
+                <span data-lang-ja="エネルギー" data-lang-en="Energy" data-lang-zh="能源">エネルギー</span>
+            </button>
+            <button class="hero-nav-btn" data-target="realestate">
+                <span class="hero-nav-icon realestate-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+                    </svg>
+                </span>
+                <span data-lang-ja="不動産" data-lang-en="Real Estate" data-lang-zh="不动产">不動産</span>
+            </button>
+        </div>
+        <div class="hero-scroll">
+            <span data-lang-ja="スクロール" data-lang-en="Scroll" data-lang-zh="下滑">スクロール</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Mission Statement -->
+    <section class="mission">
+        <div class="container">
+            <div class="mission-content">
+                <h2 class="mission-title">
+                    <span class="mission-en">Energy for Future, Space for Living.</span>
+                </h2>
+                <p class="mission-text" data-lang-ja="美錦エネルギー株式会社は、「次世代エネルギーの普及」と「豊かな住環境の創造」の両輪で、持続可能な社会の実現に貢献します。" data-lang-en="Meijin Energy Co., Ltd. contributes to the realization of a sustainable society through the dual pillars of 'promoting next-generation energy' and 'creating rich living environments.'" data-lang-zh="美锦能源株式会社，通过"次世代能源的普及"与"丰富居住环境的创造"双轮驱动，为实现可持续发展社会做贡献。">美錦エネルギー株式会社は、「次世代エネルギーの普及」と「豊かな住環境の創造」の両輪で、持続可能な社会の実現に貢献します。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Overview -->
+    <section class="business-overview" id="business">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-lang-ja="事業内容" data-lang-en="Business" data-lang-zh="业务介绍">事業内容</span>
+                <h2 class="section-title" data-lang-ja="二つの事業領域" data-lang-en="Two Business Domains" data-lang-zh="两大业务领域">二つの事業領域</h2>
+            </div>
+            
+            <div class="business-cards">
+                <!-- Hydrogen Energy Card -->
+                <div class="business-card energy-card" id="hydrogen">
+                    <div class="card-visual">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 80 80" fill="none">
+                                <circle cx="40" cy="40" r="35" stroke="currentColor" stroke-width="1"/>
+                                <circle cx="40" cy="40" r="25" stroke="currentColor" stroke-width="1"/>
+                                <circle cx="40" cy="40" r="15" stroke="currentColor" stroke-width="1"/>
+                                <text x="40" y="45" text-anchor="middle" fill="currentColor" font-size="16" font-weight="600">H₂</text>
+                            </svg>
+                        </div>
+                        <div class="card-decoration">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title" data-lang-ja="水素エネルギー事業" data-lang-en="Hydrogen Energy Division" data-lang-zh="氢能业务">水素エネルギー事業</h3>
+                        <p class="card-subtitle" data-lang-ja="中国母公司の技術窓口と商務拠点" data-lang-en="Technical gateway and business hub for our Chinese parent company" data-lang-zh="中国母公司在日本的技术窗口与商务枢纽">中国母公司の技術窓口と商務拠点</p>
+                        
+                        <ul class="card-features">
+                            <li>
+                                <span class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"/>
+                                    </svg>
+                                </span>
+                                <span data-lang-ja="技術・設備の導入・輸出" data-lang-en="Technology & Equipment Import/Export" data-lang-zh="技术与设备引进/输出">技術・設備の導入・輸出</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                                    </svg>
+                                </span>
+                                <span data-lang-ja="市場調査とパートナーシップ" data-lang-en="Market Research & Partnerships" data-lang-zh="市场调研与合作">市場調査とパートナーシップ</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                                    </svg>
+                                </span>
+                                <span data-lang-ja="サプライチェーン管理" data-lang-en="Supply Chain Management" data-lang-zh="供应链管理">サプライチェーン管理</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="#contact" class="card-link" data-lang-ja="お問い合わせ" data-lang-en="Contact Us" data-lang-zh="联系我们">お問い合わせ →</a>
+                    </div>
+                </div>
+
+                <!-- Real Estate Card -->
+                <div class="business-card realestate-card" id="realestate">
+                    <div class="card-visual">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 80 80" fill="none">
+                                <rect x="15" y="30" width="50" height="35" stroke="currentColor" stroke-width="1"/>
+                                <path d="M10 30L40 10L70 30" stroke="currentColor" stroke-width="1"/>
+                                <rect x="25" y="40" width="12" height="10" stroke="currentColor" stroke-width="1"/>
+                                <rect x="43" y="40" width="12" height="10" stroke="currentColor" stroke-width="1"/>
+                                <rect x="32" y="52" width="16" height="13" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <div class="card-decoration gold">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title" data-lang-ja="不動産事業" data-lang-en="Real Estate Division" data-lang-zh="不动产业务">不動産事業</h3>
+                        <p class="card-subtitle" data-lang-ja="専門のデベロッパー＆不動産コンサルタント" data-lang-en="Professional Developer & Real Estate Consultant" data-lang-zh="专业的开发商与置业顾问">専門のデベロッパー＆不動産コンサルタント</p>
+                        
+                        <ul class="card-features">
+                            <li>
+                                <span class="feature-icon gold">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5"/>
+                                    </svg>
+                                </span>
+                                <span data-lang-ja="不動産開発" data-lang-en="Real Estate Development" data-lang-zh="不动产开发">不動産開発</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon gold">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                                    </svg>
+                                </span>
+                                <span data-lang-ja="不動産仲介サービス" data-lang-en="Brokerage Services" data-lang-zh="不动产中介服务">不動産仲介サービス</span>
+                            </li>
+                            <li>
+                                <span class="feature-icon gold">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </span>
+                                <span data-lang-ja="投資コンサルティング" data-lang-en="Investment Consulting" data-lang-zh="投资咨询">投資コンサルティング</span>
+                            </li>
+                        </ul>
+                        
+                        <a href="#contact" class="card-link gold" data-lang-ja="お問い合わせ" data-lang-en="Contact Us" data-lang-zh="联系我们">お問い合わせ →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Section -->
+    <section class="company" id="company">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-lang-ja="会社概要" data-lang-en="Company" data-lang-zh="公司概况">会社概要</span>
+                <h2 class="section-title" data-lang-ja="美錦エネルギーについて" data-lang-en="About Meijin Energy" data-lang-zh="关于美锦能源">美錦エネルギーについて</h2>
+            </div>
+
+            <div class="company-grid">
+                <!-- CEO Message -->
+                <div class="ceo-message">
+                    <div class="ceo-header">
+                        <div class="ceo-avatar">
+                            <span>呉</span>
+                        </div>
+                        <div class="ceo-info">
+                            <h3 data-lang-ja="代表挨拶" data-lang-en="CEO Message" data-lang-zh="CEO致辞">代表挨拶</h3>
+                            <p class="ceo-name">
+                                <span data-lang-ja="代表取締役" data-lang-en="CEO" data-lang-zh="首席执行官">代表取締役</span>
+                                <strong>呉 福興</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="ceo-content">
+                        <p data-lang-ja="尊敬される皆様、パートナーの皆様へ。当社のウェブサイトへようこそ。私たちは、中国企業の日本での発展をサポートする専門サービスを提供しております。" data-lang-en="Dear valued customers and partners, welcome to our company website. We are honored to introduce our company and our professional services supporting Chinese enterprises in Japan." data-lang-zh="尊敬的各位客户与合作伙伴：欢迎来到我们的公司网站。我很荣幸向大家介绍我们的公司，以及我们为中国企业在日本发展所提供的专业服务。">尊敬される皆様、パートナーの皆様へ。当社のウェブサイトへようこそ。私たちは、中国企業の日本での発展をサポートする専門サービスを提供しております。</p>
+                        <p data-lang-ja="日本市場は大きな可能性を秘めた消費市場であり、技術革新の最前線でもあります。電気自動車の台頭、AIやIoTの普及により、無限のビジネスチャンスが見えています。" data-lang-en="The Japanese market is not only a consumer market full of potential but also at the forefront of technological innovation. With the rise of electric vehicles and the spread of AI and IoT, we see unlimited business opportunities." data-lang-zh="在当前的全球经济背景下，日本市场不仅是一个充满潜力的消费市场，更是一个技术创新的前沿。日本企业通过尖端技术来推动创新，已经展现出非凡的成就。">日本市場は大きな可能性を秘めた消費市場であり、技術革新の最前線でもあります。電気自動車の台頭、AIやIoTの普及により、無限のビジネスチャンスが見えています。</p>
+                        <p data-lang-ja="水素エネルギー分野における日本のリーダーシップは、企業に大きな成長の可能性を提供しています。私たちは中国企業がこの優位性を活用し、持続可能なエネルギー開発を共に推進することを目指しています。" data-lang-en="Japan's leadership in hydrogen energy provides enormous growth potential for enterprises. We aim to help Chinese companies leverage this advantage and jointly promote sustainable energy development." data-lang-zh="此外，日本在氢能源领域的领先地位同样为企业提供了巨大的发展潜力。我们希望帮助中国企业利用这一优势，共同推进可持续能源的发展。">水素エネルギー分野における日本のリーダーシップは、企業に大きな成長の可能性を提供しています。私たちは中国企業がこの優位性を活用し、持続可能なエネルギー開発を共に推進することを目指しています。</p>
+                    </div>
+                </div>
+
+                <!-- Company Info -->
+                <div class="company-info">
+                    <h3 data-lang-ja="会社情報" data-lang-en="Company Information" data-lang-zh="公司信息">会社情報</h3>
+                    <table class="info-table">
+                        <tr>
+                            <th data-lang-ja="会社名" data-lang-en="Company Name" data-lang-zh="公司名称">会社名</th>
+                            <td>
+                                <span data-lang-ja="美錦エネルギー株式会社" data-lang-en="Meijin Energy Co., Ltd." data-lang-zh="美锦能源株式会社">美錦エネルギー株式会社</span><br>
+                                <small>BIKIN.Co.,Ltd.</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th data-lang-ja="所在地" data-lang-en="Address" data-lang-zh="地址">所在地</th>
+                            <td>
+                                <span data-lang-ja="〒556-0001" data-lang-en="556-0001" data-lang-zh="〒556-0001">〒556-0001</span><br>
+                                <span data-lang-ja="大阪市浪速区下寺3-18-7" data-lang-en="3-18-7 Shimodera, Naniwa-ku, Osaka" data-lang-zh="大阪市浪速区下寺3-18-7">大阪市浪速区下寺3-18-7</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th data-lang-ja="電話" data-lang-en="Phone" data-lang-zh="电话">電話</th>
+                            <td><a href="tel:050-6868-2230">050-6868-2230</a></td>
+                        </tr>
+                        <tr>
+                            <th data-lang-ja="メール" data-lang-en="Email" data-lang-zh="邮箱">メール</th>
+                            <td><a href="mailto:wufuxing@bikin.jp">wufuxing@bikin.jp</a></td>
+                        </tr>
+                        <tr>
+                            <th data-lang-ja="代表取締役" data-lang-en="CEO" data-lang-zh="代表董事">代表取締役</th>
+                            <td data-lang-ja="姚 錦城" data-lang-en="Yao Jincheng" data-lang-zh="姚锦城">姚 錦城</td>
+                        </tr>
+                        <tr>
+                            <th data-lang-ja="インボイス番号" data-lang-en="Invoice Number" data-lang-zh="发票登记号">インボイス番号</th>
+                            <td>T5120001243787</td>
+                        </tr>
+                    </table>
+
+                    <div class="group-info">
+                        <h4 data-lang-ja="関連会社" data-lang-en="Affiliated Company" data-lang-zh="关联公司">関連会社</h4>
+                        <div class="group-card">
+                            <div class="group-badge" data-lang-ja="中国上場企業" data-lang-en="Listed in China" data-lang-zh="中国上市企业">中国上場企業</div>
+                            <p class="group-name" data-lang-ja="美錦集團" data-lang-en="Meijin Group" data-lang-zh="美锦集团">美錦集團</p>
+                            <p class="group-desc" data-lang-ja="中国の水素エネルギー産業のリーディングカンパニー" data-lang-en="Leading company in China's hydrogen energy industry" data-lang-zh="中国氢能源产业的龙头企业">中国の水素エネルギー産業のリーディングカンパニー</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Philosophy -->
+            <div class="philosophy">
+                <h3 data-lang-ja="企業理念" data-lang-en="Corporate Philosophy" data-lang-zh="企业理念">企業理念</h3>
+                <div class="philosophy-grid">
+                    <div class="philosophy-item">
+                        <span class="philosophy-num">01</span>
+                        <h4 data-lang-ja="架け橋" data-lang-en="Bridge" data-lang-zh="桥梁">架け橋</h4>
+                        <p data-lang-ja="日中間の技術・ビジネス交流の架け橋となり、両国の発展に貢献します。" data-lang-en="We serve as a bridge for technology and business exchange between Japan and China, contributing to the development of both countries." data-lang-zh="成为中日技术与商务交流的桥梁，为两国发展做出贡献。">日中間の技術・ビジネス交流の架け橋となり、両国の発展に貢献します。</p>
+                    </div>
+                    <div class="philosophy-item">
+                        <span class="philosophy-num">02</span>
+                        <h4 data-lang-ja="持続可能性" data-lang-en="Sustainability" data-lang-zh="可持续性">持続可能性</h4>
+                        <p data-lang-ja="クリーンエネルギーの普及を通じて、持続可能な社会の実現を目指します。" data-lang-en="Through the promotion of clean energy, we aim to realize a sustainable society." data-lang-zh="通过推广清洁能源，致力于实现可持续发展的社会。">クリーンエネルギーの普及を通じて、持続可能な社会の実現を目指します。</p>
+                    </div>
+                    <div class="philosophy-item">
+                        <span class="philosophy-num">03</span>
+                        <h4 data-lang-ja="価値創造" data-lang-en="Value Creation" data-lang-zh="价值创造">価値創造</h4>
+                        <p data-lang-ja="不動産開発を通じて、人々の豊かな暮らしと地域社会の発展に寄与します。" data-lang-en="Through real estate development, we contribute to enriching people's lives and community development." data-lang-zh="通过不动产开发，为人们的富足生活和地区社会的发展做出贡献。">不動産開発を通じて、人々の豊かな暮らしと地域社会の発展に寄与します。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section class="sustainability" id="sustainability">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-label" data-lang-ja="サステナビリティ" data-lang-en="Sustainability" data-lang-zh="可持续发展">サステナビリティ</span>
+                <h2 class="section-title" data-lang-ja="持続可能な社会のために" data-lang-en="For a Sustainable Society" data-lang-zh="为了可持续发展的社会">持続可能な社会のために</h2>
+            </div>
+
+            <div class="sdg-intro">
+                <p data-lang-ja="美錦エネルギーは、SDGs（持続可能な開発目標）の達成に向けて、水素エネルギー事業と不動産事業の両面から貢献してまいります。" data-lang-en="Meijin Energy contributes to achieving the SDGs (Sustainable Development Goals) through both our hydrogen energy and real estate businesses." data-lang-zh="美锦能源致力于从氢能业务和不动产业务两方面，为实现SDGs（可持续发展目标）做出贡献。">美錦エネルギーは、SDGs（持続可能な開発目標）の達成に向けて、水素エネルギー事業と不動産事業の両面から貢献してまいります。</p>
+            </div>
+
+            <div class="sdg-grid">
+                <div class="sdg-card">
+                    <div class="sdg-icon">
+                        <span class="sdg-number">7</span>
+                    </div>
+                    <h4 data-lang-ja="エネルギーをみんなに そしてクリーンに" data-lang-en="Affordable and Clean Energy" data-lang-zh="经济适用的清洁能源">エネルギーをみんなに そしてクリーンに</h4>
+                    <p data-lang-ja="水素エネルギーの普及促進" data-lang-en="Promoting hydrogen energy adoption" data-lang-zh="推广氢能源的普及">水素エネルギーの普及促進</p>
+                </div>
+                <div class="sdg-card">
+                    <div class="sdg-icon">
+                        <span class="sdg-number">9</span>
+                    </div>
+                    <h4 data-lang-ja="産業と技術革新の基盤をつくろう" data-lang-en="Industry, Innovation and Infrastructure" data-lang-zh="产业、创新和基础设施">産業と技術革新の基盤をつくろう</h4>
+                    <p data-lang-ja="日中間の技術交流推進" data-lang-en="Promoting Japan-China technology exchange" data-lang-zh="推进中日技术交流">日中間の技術交流推進</p>
+                </div>
+                <div class="sdg-card">
+                    <div class="sdg-icon">
+                        <span class="sdg-number">11</span>
+                    </div>
+                    <h4 data-lang-ja="住み続けられるまちづくりを" data-lang-en="Sustainable Cities and Communities" data-lang-zh="可持续城市和社区">住み続けられるまちづくりを</h4>
+                    <p data-lang-ja="環境配慮型の不動産開発" data-lang-en="Environmentally conscious real estate development" data-lang-zh="环保型不动产开发">環境配慮型の不動産開発</p>
+                </div>
+                <div class="sdg-card">
+                    <div class="sdg-icon">
+                        <span class="sdg-number">17</span>
+                    </div>
+                    <h4 data-lang-ja="パートナーシップで目標を達成しよう" data-lang-en="Partnerships for the Goals" data-lang-zh="促进目标实现的伙伴关系">パートナーシップで目標を達成しよう</h4>
+                    <p data-lang-ja="国際的なビジネス連携" data-lang-en="International business collaboration" data-lang-zh="国际商业合作">国際的なビジネス連携</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news" id="news">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-lang-ja="ニュース" data-lang-en="News" data-lang-zh="新闻资讯">ニュース</span>
+                <h2 class="section-title" data-lang-ja="最新情報" data-lang-en="Latest News" data-lang-zh="最新动态">最新情報</h2>
+            </div>
+
+            <div class="news-list" id="newsList">
+                <article class="news-item">
+                    <time class="news-date">2025.01.15</time>
+                    <span class="news-tag energy" data-lang-ja="水素エネルギー" data-lang-en="Hydrogen" data-lang-zh="氢能">水素エネルギー</span>
+                    <h3 class="news-title">
+                        <a href="#" data-lang-ja="中国美錦集團との技術提携を強化" data-lang-en="Strengthening technical cooperation with China's Meijin Group" data-lang-zh="加强与中国美锦集团的技术合作">中国美錦集團との技術提携を強化</a>
+                    </h3>
+                </article>
+                <article class="news-item">
+                    <time class="news-date">2025.01.10</time>
+                    <span class="news-tag realestate" data-lang-ja="不動産" data-lang-en="Real Estate" data-lang-zh="不动产">不動産</span>
+                    <h3 class="news-title">
+                        <a href="#" data-lang-ja="大阪市内新規開発プロジェクト始動" data-lang-en="New development project launched in Osaka City" data-lang-zh="大阪市内新开发项目启动">大阪市内新規開発プロジェクト始動</a>
+                    </h3>
+                </article>
+                <article class="news-item">
+                    <time class="news-date">2024.12.20</time>
+                    <span class="news-tag company" data-lang-ja="お知らせ" data-lang-en="Announcement" data-lang-zh="公告">お知らせ</span>
+                    <h3 class="news-title">
+                        <a href="#" data-lang-ja="年末年始の営業についてのお知らせ" data-lang-en="Notice regarding year-end and New Year operations" data-lang-zh="年末年初营业通知">年末年始の営業についてのお知らせ</a>
+                    </h3>
+                </article>
+            </div>
+
+            <div class="news-more">
+                <a href="#" class="btn-outline" data-lang-ja="すべてのニュースを見る" data-lang-en="View All News" data-lang-zh="查看全部新闻">すべてのニュースを見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-lang-ja="お問い合わせ" data-lang-en="Contact" data-lang-zh="联系我们">お問い合わせ</span>
+                <h2 class="section-title" data-lang-ja="ご連絡ください" data-lang-en="Get in Touch" data-lang-zh="联系我们">ご連絡ください</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-lead" data-lang-ja="水素エネルギー事業、不動産に関するお問い合わせは、下記よりお気軽にご連絡ください。" data-lang-en="For inquiries about hydrogen energy business or real estate, please feel free to contact us below." data-lang-zh="如有关于氢能业务或不动产的咨询，请随时通过以下方式联系我们。">水素エネルギー事業、不動産に関するお問い合わせは、下記よりお気軽にご連絡ください。</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <small data-lang-ja="電話" data-lang-en="Phone" data-lang-zh="电话">電話</small>
+                                <a href="tel:050-6868-2230">050-6868-2230</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <small data-lang-ja="メール" data-lang-en="Email" data-lang-zh="邮箱">メール</small>
+                                <a href="mailto:wufuxing@bikin.jp">wufuxing@bikin.jp</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <small data-lang-ja="所在地" data-lang-en="Address" data-lang-zh="地址">所在地</small>
+                                <address data-lang-ja="〒556-0001 大阪市浪速区下寺3-18-7" data-lang-en="3-18-7 Shimodera, Naniwa-ku, Osaka 556-0001" data-lang-zh="〒556-0001 大阪市浪速区下寺3-18-7">〒556-0001 大阪市浪速区下寺3-18-7</address>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-lang-ja="お名前" data-lang-en="Name" data-lang-zh="姓名">お名前</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-lang-ja="メールアドレス" data-lang-en="Email Address" data-lang-zh="邮箱地址">メールアドレス</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company" data-lang-ja="会社名" data-lang-en="Company" data-lang-zh="公司名称">会社名</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label for="inquiry" data-lang-ja="お問い合わせ種別" data-lang-en="Inquiry Type" data-lang-zh="咨询类型">お問い合わせ種別</label>
+                        <select id="inquiry" name="inquiry">
+                            <option value="" data-lang-ja="選択してください" data-lang-en="Please select" data-lang-zh="请选择">選択してください</option>
+                            <option value="hydrogen" data-lang-ja="水素エネルギー事業について" data-lang-en="About Hydrogen Energy Business" data-lang-zh="关于氢能业务">水素エネルギー事業について</option>
+                            <option value="realestate" data-lang-ja="不動産事業について" data-lang-en="About Real Estate Business" data-lang-zh="关于不动产业务">不動産事業について</option>
+                            <option value="partnership" data-lang-ja="業務提携について" data-lang-en="About Business Partnership" data-lang-zh="关于业务合作">業務提携について</option>
+                            <option value="other" data-lang-ja="その他" data-lang-en="Other" data-lang-zh="其他">その他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-lang-ja="お問い合わせ内容" data-lang-en="Message" data-lang-zh="咨询内容">お問い合わせ内容</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" data-lang-ja="送信する" data-lang-en="Send Message" data-lang-zh="发送">送信する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M20 12L28 16V24L20 28L12 24V16L20 12Z" fill="currentColor"/>
+                                <circle cx="20" cy="20" r="3" fill="var(--color-bg-dark)"/>
+                            </svg>
+                        </span>
+                        <span class="footer-logo-text">
+                            <span data-lang-ja="美錦エネルギー株式会社" data-lang-en="MEIJIN ENERGY Co., Ltd." data-lang-zh="美锦能源株式会社">美錦エネルギー株式会社</span>
+                            <small>BIKIN.Co.,Ltd.</small>
+                        </span>
+                    </a>
+                    <p class="footer-tagline">Energy for Future, Space for Living.</p>
+                </div>
+                
+                <nav class="footer-nav">
+                    <div class="footer-nav-group">
+                        <h4 data-lang-ja="事業内容" data-lang-en="Business" data-lang-zh="业务">事業内容</h4>
+                        <ul>
+                            <li><a href="#hydrogen" data-lang-ja="水素エネルギー事業" data-lang-en="Hydrogen Energy" data-lang-zh="氢能业务">水素エネルギー事業</a></li>
+                            <li><a href="#realestate" data-lang-ja="不動産事業" data-lang-en="Real Estate" data-lang-zh="不动产业务">不動産事業</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h4 data-lang-ja="会社情報" data-lang-en="Company" data-lang-zh="公司">会社情報</h4>
+                        <ul>
+                            <li><a href="#company" data-lang-ja="会社概要" data-lang-en="About Us" data-lang-zh="公司概况">会社概要</a></li>
+                            <li><a href="#sustainability" data-lang-ja="サステナビリティ" data-lang-en="Sustainability" data-lang-zh="可持续发展">サステナビリティ</a></li>
+                            <li><a href="#news" data-lang-ja="ニュース" data-lang-en="News" data-lang-zh="新闻">ニュース</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-group">
+                        <h4 data-lang-ja="お問い合わせ" data-lang-en="Contact" data-lang-zh="联系">お問い合わせ</h4>
+                        <ul>
+                            <li><a href="tel:050-6868-2230">050-6868-2230</a></li>
+                            <li><a href="mailto:wufuxing@bikin.jp">wufuxing@bikin.jp</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 美錦エネルギー株式会社 All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#" data-lang-ja="プライバシーポリシー" data-lang-en="Privacy Policy" data-lang-zh="隐私政策">プライバシーポリシー</a>
+                    <a href="#" data-lang-ja="特定商取引法に基づく表記" data-lang-en="Legal Notice" data-lang-zh="特定商业交易法标示">特定商取引法に基づく表記</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
